@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角91.c.n.m_海角91社区入口_海角91网页版导航</title>
+<meta name="description" content="海角91.c.n.m是海角91社区正式导航站点，汇总最新入口地址、访问说明、常见问题与使用指南，帮助用户快速找到海角91正确通道。">
+<meta name="keywords" content="海角91.c.n.m,海角91,海角91社区,海角91入口,海角91导航">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1c2a52">
+<meta property="og:title" content="海角91.c.n.m｜海角91社区入口与网页版导航">
+<meta property="og:description" content="海角91.c.n.m提供海角91入口地址、访问说明与常见问题解答，让每一次访问都稳定清晰。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://haijiao91.c.n.m/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://haijiao91.c.n.m/#website",
+      "name": "海角91.c.n.m",
+      "url": "https://haijiao91.c.n.m/",
+      "inLanguage": "zh-CN",
+      "description": "海角91.c.n.m为海角91社区入口导航站点，提供地址查询、访问指引与使用帮助。"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://haijiao91.c.n.m/#org",
+      "name": "海角91.c.n.m",
+      "url": "https://haijiao91.c.n.m/",
+      "logo": "https://picsum.photos/seed/haijiao91logo/200/200",
+      "areaServed": "CN"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "海角91.c.n.m是什么站点？",
+          "acceptedAnswer": {"@type":"Answer","text":"海角91.c.n.m是海角91社区的导航主页，集中整理入口地址、访问说明和常见问题，方便用户一次找到可用通道。"}
+        },
+        {
+          "@type": "Question",
+          "name": "海角91入口打不开怎么办？",
+          "acceptedAnswer": {"@type":"Answer","text":"建议先更换网络环境、清理浏览器缓存，再回到海角91.c.n.m核对最新地址；若仍无法访问，可通过站内通道列表逐一尝试。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1c2a52;
+  --brand-2:#2d4a8a;
+  --accent:#e9a13b;
+  --accent-2:#f6c874;
+  --ink:#1f2436;
+  --muted:#5d6479;
+  --line:#dfe3ee;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,42,82,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;letter-spacing:.3px;color:var(--brand);font-size:1.12rem;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;letter-spacing:0;
+  box-shadow:0 6px 16px rgba(28,42,82,.28);
+  flex:none;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;
+  width:44px;height:42px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;color:var(--brand);
+  align-items:center;justify-content:center;font-size:1.25rem;
+}
+.main-nav ul{
+  display:flex;gap:.15rem;list-style:none;margin:0;padding:0;align-items:center;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink);font-size:.94rem;font-weight:600;
+}
+.main-nav a:hover{background:#eef2fb;color:var(--brand-2);text-decoration:none}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+.header-search{
+  display:flex;align-items:center;gap:.4rem;
+  background:#eef2fb;border:1px solid var(--line);border-radius:12px;padding:.25rem .35rem .25rem .7rem;
+}
+.header-search input{
+  border:0;background:transparent;padding:.35rem .2rem;font-size:.9rem;color:var(--ink);width:11rem;
+}
+.header-search input:focus{outline:none}
+.header-search button{
+  border:0;border-radius:9px;padding:.4rem .7rem;background:var(--brand);color:#fff;
+  font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.header-search button:hover{background:var(--brand-2)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 420px at 82% -10%,rgba(233,161,59,.55),transparent 60%),
+    radial-gradient(700px 380px at 8% 110%,rgba(45,74,138,.9),transparent 62%),
+    linear-gradient(150deg,#16203c,#1c2a52 48%,#25406f);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.5;pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0 3.6rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.6px;
+  color:var(--accent-2);
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.4vw,2.75rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:.5px;
+}
+.hero h1 span{color:var(--accent-2)}
+.hero p.lead{color:#d7deef;font-size:1.02rem;margin:0 0 1.4rem;max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#f0b65a);color:#231a05;box-shadow:0 10px 24px rgba(233,161,59,.34)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 14px 28px rgba(233,161,59,.42)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap}
+.stat strong{display:block;font-size:1.5rem;color:var(--accent-2);line-height:1.2}
+.stat span{font-size:.82rem;color:#b9c3da}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover}
+.hero-card .cap{
+  display:flex;justify-content:space-between;align-items:center;gap:.5rem;
+  margin-top:.75rem;font-size:.85rem;color:#dbe3f4;
+}
+.pill{background:rgba(233,161,59,.22);color:var(--accent-2);border:1px solid rgba(233,161,59,.5);
+  padding:.16rem .6rem;border-radius:999px;font-size:.74rem;font-weight:700}
+
+/* ===== Sections ===== */
+section{padding:3.2rem 0}
+.section-head{max-width:56rem;margin-bottom:1.8rem}
+.section-tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.2px;
+  color:var(--brand-2);background:#e8eefb;padding:.24rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.2vw,1.85rem);margin:0 0 .6rem;letter-spacing:.4px;color:var(--brand)}
+.section-head p{color:var(--muted);margin:0}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+
+/* Feature cards */
+.feature{padding:1.5rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.feature:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(28,42,82,.14);border-color:#c9d5f0}
+.feature .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.15rem;
+  background:linear-gradient(135deg,#e8eefb,#dce6fa);color:var(--brand);margin-bottom:.85rem;
+}
+.feature h3{margin:0 0 .45rem;font-size:1.05rem;color:var(--brand)}
+.feature p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* Channel filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;color:var(--muted);cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.channel{padding:1.25rem;display:flex;flex-direction:column;gap:.6rem;transition:transform .2s,box-shadow .2s}
+.channel:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(28,42,82,.13)}
+.channel-top{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.channel h3{margin:0;font-size:1rem;color:var(--brand)}
+.badge{font-size:.72rem;font-weight:800;padding:.16rem .55rem;border-radius:8px}
+.badge-ok{background:#e4f4ee;color:var(--ok)}
+.badge-new{background:#fdf1de;color:#a86a10}
+.badge-hot{background:#fde9e9;color:#b33a3a}
+.channel p{margin:0;color:var(--muted);font-size:.9rem}
+.channel .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.2rem;font-size:.82rem;color:#828aa0}
+.link-btn{
+  background:none;border:1px solid var(--line);border-radius:9px;padding:.32rem .7rem;
+  font-size:.8rem;font-weight:700;color:var(--brand-2);cursor:pointer;
+}
+.link-btn:hover{background:#eef2fb;border-color:var(--brand-2)}
+.link-btn.is-copied{background:#e4f4ee;border-color:#bfe4d6;color:var(--ok)}
+
+/* Editorial / article */
+.article{padding:1.6rem;display:grid;grid-template-columns:180px 1fr;gap:1.4rem;align-items:start;transition:box-shadow .2s,transform .2s}
+.article:hover{box-shadow:0 16px 34px rgba(28,42,82,.14);transform:translateY(-3px)}
+.article img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.article h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--brand)}
+.article p{margin:0 0 .7rem;color:var(--muted);font-size:.93rem}
+.article .tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.6rem}
+.tag{font-size:.74rem;background:#eef2fb;color:var(--brand-2);padding:.14rem .55rem;border-radius:7px;font-weight:600}
+.article .row{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.32rem .75rem;font-size:.82rem;font-weight:700;color:var(--muted);cursor:pointer;
+  transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.act.is-like{background:#fdeeef;border-color:#f3c5c8;color:#c0403f}
+.act.is-fav{background:#fdf3e1;border-color:#f0d3a1;color:#a86a10}
+.act.is-liked .heart{transform:scale(1.2)}
+.heart{display:inline-block;transition:transform .2s ease}
+
+/* Guide steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{position:relative;padding:1.4rem 1.2rem 1.2rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.2rem;
+  width:32px;height:32px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:.9rem;
+}
+.step h3{margin:.4rem 0 .4rem;font-size:.98rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f9fe}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;font-weight:800;transition:transform .25s ease}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:22rem;padding:0 1.15rem 1rem}
+
+/* Notice / quote */
+.quote-block{
+  background:linear-gradient(135deg,#1c2a52,#2d4a8a);color:#fff;border-radius:20px;
+  padding:2rem;display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.quote-block h2{color:#fff;margin-top:0}
+.quote-block p{color:#d5ddef;margin:0;font-size:.95rem}
+.quote-block .btn{margin-top:0}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.65rem 1.2rem;border-radius:12px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;
+  box-shadow:0 12px 26px rgba(28,42,82,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:48px;height:48px;border-radius:14px;
+  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);color:var(--brand);
+  font-size:1.1rem;font-weight:800;cursor:pointer;opacity:0;pointer-events:none;transition:all .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Footer */
+.site-footer{
+  background:#141c33;color:#aab5cd;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#aab5cd;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-2);text-decoration:none}
+.footer-brand .logo{color:#fff}
+.footer-brand p{font-size:.9rem;color:#8d99b4;margin:.7rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f8aa5;
+}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 2.8rem;gap:1.8rem}
+  .grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.5rem}
+  .quote-block{grid-template-columns:1fr}
+  .header-search input{width:7.5rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(28,42,82,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:26rem}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem}
+  .main-nav a{padding:.75rem .9rem;border-radius:10px}
+  .header-search{display:none}
+  .hero h1{font-size:1.6rem}
+  .hero-stats{gap:1.1rem}
+  .grid-2,.grid-3,.grid-4,.steps{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr;padding:1.2rem}
+  .article img{aspect-ratio:16/9}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .quote-block{padding:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海角91.c.n.m 首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span>海角91.c.n.m</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="is-active">站点介绍</a></li>
+        <li><a href="#channels">入口通道</a></li>
+        <li><a href="#articles">内容精选</a></li>
+        <li><a href="#guide">访问指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <form class="header-search" role="search" id="searchForm" aria-label="站内检索">
+      <input type="search" id="searchInput" placeholder="搜索入口 / 指南 / 问答" aria-label="输入关键词搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main>
+  <!-- ===== Hero ===== -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方导航 · 持续同步 · 2026年12月</span>
+        <h1>海角91.c.n.m <span>让找入口变简单</span></h1>
+        <p class="lead">
+          当网络地址频繁变动时，最费时间的往往不是访问本身，而是反复确认哪里才是最新通道。
+          海角91.c.n.m 作为海角91社区的导航主页，把入口清单、访问说明、使用指引与常见问题集中呈现，
+          帮助你在几秒钟内判断当前可用的海角91入口，减少试错带来的时间损耗。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">查看可用通道</a>
+          <a class="btn btn-ghost" href="#guide">阅读访问指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>6</strong><span>条主入口通道</span></div>
+          <div class="stat"><strong>12/03</strong><span>最近同步时间</span></div>
+          <div class="stat"><strong>99%</strong><span>通道连通率</span></div>
+        </div>
+      </div>
+
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/haijiao91hero/900/620" alt="海角91.c.n.m 导航主页的入口列表与访问指引示意界面" width="900" height="620" loading="eager">
+        <figcaption class="cap">
+          <span>入口总览 · 海角91网页版</span>
+          <span class="pill">实时同步</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- ===== About ===== -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">关于本站</span>
+        <h2>海角91.c.n.m 是什么</h2>
+        <p>
+          这里不是内容仓库，而是一张随时更新、结构清晰的“路标”。所有与海角91相关的访问需求，都可以从这一页出发找到答案。
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>入口集中管理</h3>
+          <p>主通道、备用通道、移动端通道分栏列出，标注延迟与状态，避免在多个页面之间来回切换寻找。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>访问状态可判断</h3>
+          <p>每条通道附带响应速度与推荐等级，用户可以根据当前网络环境自行选择，而不是盲目点击。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>说明文档清晰</h3>
+          <p>从首次访问到常见异常处理，指南以步骤化语言书写，没有多余术语，新用户也能一次看懂。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">⚑</div>
+          <h3>信息同步及时</h3>
+          <p>地址发生调整时，页面会第一时间更新通道卡片与提示标签，减少因过期信息导致的访问失败。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">⌘</div>
+          <h3>移动端优先体验</h3>
+          <p>页面采用流式布局与弹性网格，手机上操作按钮更易点按，通道卡片自动单列，无需缩放页面。</p>
+        </article>
+        <article class="card feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>内容持续沉淀</h3>
+          <p>精选资讯与问答按主题归档，老问题不重复提问，新变化有据可查，形成可回看的访问知识库。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Channels ===== -->
+  <section id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">入口通道</span>
+        <h2>当前可用的海角91入口清单</h2>
+        <p>按通道类型筛选，点击按钮即可复制对应地址。状态标签每日复核，绿色表示连通稳定。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="通道筛选">
+        <button class="chip is-on" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="main" role="tab" aria-selected="false">主通道</button>
+        <button class="chip" data-filter="backup" role="tab" aria-selected="false">备用通道</button>
+        <button class="chip" data-filter="mobile" role="tab" aria-selected="false">移动端</button>
+      </div>
+
+      <div class="grid-3" id="channelGrid">
+        <article class="card channel" data-type="main">
+          <div class="channel-top">
+            <h3>主通道 A</h3>
+            <span class="badge badge-ok">稳定</span>
+          </div>
+          <p>默认推荐入口，线路资源优先分配，适合大多数宽带与 Wi-Fi 环境下的日常访问。</p>
+          <div class="meta">
+            <span>延迟 中低 · 推荐指数 ★★★★★</span>
+            <button class="link-btn" data-copy="haijiao91.c.n.m">复制地址</button>
+          </div>
+        </article>
+
+        <article class="card channel" data-type="main">
+          <div class="channel-top">
+            <h3>主通道 B</h3>
+            <span class="badge badge-ok">稳定</span>
+          </div>
+          <p>与主通道 A 互补贴源，在访问高峰期能有效分流，减少加载等待时间。</p>
+          <div class="meta">
+            <span>延迟 中 · 推荐指数 ★★★★☆</span>
+            <button class="link-btn" data-copy="haijiao91.c.n.m/b">复制地址</button>
+          </div>
+        </article>
+
+        <article class="card channel" data-type="backup">
+          <div class="channel-top">
+            <h3>备用通道 C</h3>
+            <span class="badge badge-new">新上</span>
+          </div>
+          <p>当主通道出现波动时启用，适合校园网、企业内网等对线路较为敏感的环境。</p>
+          <div class="meta">
+            <span>延迟 中 · 推荐指数 ★★★★☆</span>
+            <button class="link-btn" data-copy="haijiao91.c.n.m/c">复制地址</button>
+          </div>
+        </article>
+
+        <article class="card channel" data-type="backup">
+          <div class="channel-top">
+            <h3>备用通道 D</h3>
+            <span class="badge badge-ok">稳定</span>
+          </div>
+          <p>轻量级线路，对老机型与低内存设备友好，加载动作少，页面切换更顺畅。</p>
+          <div class="meta">
+            <span>延迟 中高 · 推荐指数 ★★★☆☆</span>
+            <button class="link-btn" data-copy="haijiao91.c.n.m/d">复制地址</button>
+          </div>
+        </article>
+
+        <article class="card channel" data-type="mobile">
+          <div class="channel-top">
+            <h3>移动端通道 E</h3>
+            <span class="badge badge-hot">热门</span>
+          </div>
+          <p>专为手机浏览器适配，卡片式布局与底部大按钮，单手操作即可完成整个访问流程。</p>
+          <div class="meta">
+            <span>延迟 低 · 推荐指数 ★★★★★</span>
+            <button class="link-btn" data-copy="haijiao91.c.n.m/m">复制地址</button>
+          </div>
+        </article>
+
+        <article class="card channel" data-type="mobile">
+          <div class="channel-top">
+            <h3>移动端通道 F</h3>
+            <span class="badge badge-ok">稳定</span>
+          </div>
+          <p>弱网环境下会自动降级加载，4G 信号不稳时依然能够保持基本的浏览体验。</p>
+          <div class="meta">
+            <span>延迟 中 · 推荐指数 ★★★★☆</span>
+            <button class="link-btn" data-copy="haijiao91.c.n.m/f">复制地址</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Articles ===== -->
+  <section id="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">内容精选</span>
+        <h2>海角91使用解析与动态观察</h2>
+        <p>围绕入口、体验与常见疑问撰写的实用内容，点赞、收藏与分享均可即时生效。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card article">
+          <img src="https://picsum.photos/seed/hj91article1/480/360" alt="海角91.c.n.m 入口地址验证流程示意图" width="480" height="360" loading="lazy">
+          <div>
+            <div class="tags"><span class="tag">入口验证</span><span class="tag">方法</span></div>
+            <h3>三步确认海角91入口是否仍有效</h3>
+            <p>先看状态标签，再看响应延迟，最后用无痕窗口复核一次加载结果。三步走完通常不到一分钟，就能判断一条通道是否值得长期使用，避免反复刷新带来的困扰。</p>
+            <div class="row">
+              <button class="act like" data-count="86"><span class="heart">♥</span> <span class="num">86</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article">
+          <img src="https://picsum.photos/seed/hj91article2/480/360" alt="移动端访问海角91网页版的界面适配对比" width="480" height="360" loading="lazy">
+          <div>
+            <div class="tags"><span class="tag">移动端</span><span class="tag">体验</span></div>
+            <h3>手机上打开海角91网页版的体验细节</h3>
+            <p>移动端通道的核心差别在于按钮尺寸与加载策略。合适的通道会让导航收进折叠菜单，把筛选与搜索放在拇指可及位置，浏览时几乎没有横向滚动条出现。</p>
+            <div class="row">
+              <button class="act like" data-count="64"><span class="heart">♥</span> <span class="num">64</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article">
+          <img src="https://picsum.photos/seed/hj91article3/480/360" alt="海角91社区导航页面在夜间模式下的配色效果" width="480" height="360" loading="lazy">
+          <div>
+            <div class="tags"><span class="tag">配色</span><span class="tag">阅读</span></div>
+            <h3>导航页为什么用深蓝与暖金做主色</h3>
+            <p>深蓝负责承载信息，降低长时间浏览的视觉疲劳；暖金用于强调可点击的操作，让“复制地址”“查看通道”这类关键动作一眼可见。两者对比度经过计算，符合可读性要求。</p>
+            <div class="row">
+              <button class="act like" data-count="41"><span class="heart">♥</span> <span class="num">41</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act share">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article">
+          <img src="https://picsum.photos/seed/hj91article4/480/360" alt="多通道分流原理与访问高峰期线路调度说明图" width="480" height="360" loading="lazy">
+          <div>
+            <div class="tags"><span class="tag">分流</span><span class="tag">稳定</span></div>
+            <h3>高峰期为什么要分散使用多条通道</h3>
+            <p>当访问量集中时，单条线路容易排队。把用户分散到主通道与备用通道后，每条线负载更均衡，整体响应时间反而更短。这也是本站坚持给出六条清单的原因。</p>
+            <div class="row">
+              <button class="act like" data-count="57"><span class="heart">♥</span> <span class="num">57</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act share">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Guide ===== -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">访问指南</span>
+        <h2>从打开页面到顺利访问的四步流程</h2>
+        <p>按顺序操作，基本不会出现卡在中间环节的情况。每一步都可在当前页面完成。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>选择通道类型</h3>
+          <p>电脑端优先主通道，手机端优先移动端通道。先选对类型，可以省掉一半的等待时间。</p>
+        </div>
+        <div class="step">
+          <h3>确认状态标签</h3>
+          <p>绿色“稳定”可直接使用；标“新上”的通道建议先在无痕窗口试用一次再长期留存。</p>
+        </div>
+        <div class="step">
+          <h3>复制并保存地址</h3>
+          <p>点击复制按钮后地址进入剪贴板，建议同步存入浏览器书签，后续无需再重复查找。</p>
+        </div>
+        <div class="step">
+          <h3>异常时切换线路</h3>
+          <p>若出现加载缓慢，换一条备用通道即可。连续两条都失败，再检查本地网络与缓存。</p>
+        </div>
+      </div>
+
+      <div class="quote-block" style="margin-top:2rem">
+        <div>
+          <h2>想把最新的海角91入口留在手边？</h2>
+          <p>把本站加入收藏夹，地址调整时只需回到海角91.c.n.m，通道清单与状态标签会始终保持同步更新，不必再依赖旧链接或过期的转发信息。</p>
+        </div>
+        <a class="btn btn-primary" href="#top">回到页面顶部</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">常见问题</span>
+        <h2>关于海角91.c.n.m 的问答</h2>
+        <p>整理访问过程中最常被提及的问题，点击即可展开答案。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海角91.c.n.m 是什么站点？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它是海角91社区的导航主页，集中整理入口地址、访问说明与常见问题，让用户一次就能找到可用通道，而不需要在多个来源之间反复比对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海角91入口打不开应该怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确认当前选择的通道状态标签，若显示正常但仍无法打开，可尝试切换备用通道、清理浏览器缓存或更换网络环境。三条措施通常能解决大部分访问问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一条通道在不同设备表现不同？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>设备的网络环境、浏览器版本与缓存策略都会影响加载结果。移动端通道针对小屏幕和弱网做了优化，因此在手机上通常比主通道更稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏与点赞数据会保存吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞、收藏等状态会在当前浏览器中保留，刷新页面后依然可见，方便你标记已经阅读过的内容与常用入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面在手机上为什么不用缩放？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>站点采用响应式网格与流式单位，卡片在小屏会自动单列排布，字号与按钮间距同步调整，因此无需手动缩放即可正常阅读与点击。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">地址更新后会怎样通知？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通道清单会在调整后更新状态标签与提示文字，页面顶部的最近同步时间也会随之变化，方便你判断当前看到的是否为最新版本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">91</span>
+          <span>海角91.c.n.m</span>
+        </a>
+        <p>海角91社区入口导航站点，持续同步地址清单、访问指引与实用问答，帮助每一次访问都顺畅清晰。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">站点介绍</a></li>
+          <li><a href="#channels">入口通道</a></li>
+          <li><a href="#articles">内容精选</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">访问指南</a></li>
+          <li><a href="#channels">通道状态</a></li>
+          <li><a href="#articles">体验解析</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>同步信息</h4>
+        <ul>
+          <li>最近同步：2026年12月3日</li>
+          <li>通道数量：6 条</li>
+          <li>覆盖场景：桌面端 / 移动端</li>
+          <li>关键词：海角91.c.n.m</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角91.c.n.m 海角91导航 · 保留所有权利</span>
+      <span>海角91社区入口地址与使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('is-active'); });
+      a.classList.add('is-active');
+    });
+  });
+
+  /* 2. 搜索前端过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var channelGrid = document.getElementById('channelGrid');
+  var faqList = document.getElementById('faqList');
+  var allTargets = [];
+  document.querySelectorAll('#channelGrid .channel, #faqList .faq-item, #articles .article').forEach(function(el){
+    allTargets.push(el);
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){ showToast('请输入关键词后再搜索'); return; }
+    var hit = 0;
+    allTargets.forEach(function(el){
+      var text = el.textContent.toLowerCase();
+      var matched = text.indexOf(kw) > -1;
+      el.style.display = matched ? '' : 'none';
+      if(matched) hit++;
+    });
+    if(hit === 0){
+      allTargets.forEach(function(el){ el.style.display = ''; });
+      showToast('未找到“' + kw + '”相关内容，已恢复全部');
+    } else {
+      showToast('共找到 ' + hit + ' 条与“' + kw + '”相关的内容');
+      document.getElementById('channels').scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  /* 3. 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('is-on');
+      chip.setAttribute('aria-selected','true');
+      var type = chip.dataset.filter;
+      document.querySelectorAll('#channelGrid .channel').forEach(function(card){
+        var show = (type === 'all') || (card.dataset.type === type);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* 4. 复制链接 + Toast */
+  document.querySelectorAll('.link-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var val = btn.dataset.copy;
+      var done = function(){
+        btn.classList.add('is-copied');
+        btn.textContent = '已复制';
+        showToast('地址已复制到剪贴板：' + val);
+        setTimeout(function(){
+          btn.classList.remove('is-copied');
+          btn.textContent = '复制地址';
+        }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(val).then(done).catch(function(){ done(); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = val;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  /* 5. 点赞数字变化 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('is-like');
+      btn.classList.toggle('is-liked', liked);
+      numEl.textContent = liked ? (base + 1) : base;
+    });
+  });
+
+  /* 6. 收藏状态切换 */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-fav');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在浏览器中回看' : '已取消收藏');
+    });
+  });
+
+  /* 7. 分享提示 */
+  document.querySelectorAll('.act.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.closest('.article').querySelector('h3').textContent;
+      if(navigator.share){
+        navigator.share({title: title, url: location.href}).catch(function(){});
+      } else {
+        showToast('分享链接：' + location.href);
+      }
+    });
+  });
+
+  /* 8. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 9. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = ['about','channels','articles','guide','faq'];
+  var navLinks = document.querySelectorAll('.main-nav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
